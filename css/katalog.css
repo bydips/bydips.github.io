@@ -135,3 +135,36 @@
     gap: 0.75rem;
   }
 }
+
+/* Badge modifiers: separate styles for live/demo/soon statuses */
+.katalog-card__badge--live {
+  background: #121212; /* keep existing dark badge */
+  color: #fff;
+  padding-left: 0.9rem; /* provide room for the status dot */
+  z-index: 12; /* ensure it sits above thumb image */
+}
+
+.katalog-card__badge--live::before {
+  content: '';
+  position: absolute;
+  left: 0.38rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 80%;
+  background: #D3FE50;
+  box-shadow: 0 0 8px rgba(211,254,80,0.25);
+  animation: katalog-live-pulse 1.2s infinite ease-in-out;
+}
+
+@keyframes katalog-live-pulse {
+  0% { transform: translateY(-50%) scale(1); opacity: 1 }
+  50% { transform: translateY(-50%) scale(1.6); opacity: 0.6 }
+  100% { transform: translateY(-50%) scale(1); opacity: 1 }
+}
+
+/* demo variant keeps the default badge look but allows future customization */
+.katalog-card__badge--demo {
+  /* no change for now — kept to allow separation of logic */
+}
