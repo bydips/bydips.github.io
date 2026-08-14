@@ -45,9 +45,6 @@ layout: null
           <div class="hero-copy">
             <p class="micro-label mono">By Driven Purpose</p>
             <h1>Bantu calon pelanggan mengenal produk dan layanan Anda secara profesional</h1>
-            <p class="hero-sub">
-              Kami Membangun Website yang Mendukung Bisnis Anda
-            </p>
             <div class="hero-cta">
               <a class="btn btn-light" href="/contact/">Konsultasi Gratis Sekarang</a>
               <a class="btn btn-outline" href="/katalog/">Lihat Katalog Website</a>
@@ -63,37 +60,38 @@ layout: null
             </div>
 
             <div class="service-grid">
-              <article class="service-detail">
-                <button class="service-item active" type="button" data-service="clarity">Website</button>
-                <button class="service-item" type="button" data-service="structure">Optimasi</button>
-                <button class="service-item" type="button" data-service="conversion">Desain Visual</button>
-                <button class="service-item" type="button" data-service="performance">Marketing</button>
-                <button class="service-item" type="button" data-service="analytics">Konsultansi</button>
-                <div class="service-detail-content">
-                  <p class="mono detail-kicker" id="serviceTag">Website</p>
-                  <h2 id="serviceTitle">Pembuatan Website Baru</h2>
-                  <p id="serviceText">
-                    Membangun website profesional yang dirancang strategis, fokus pada kemudahan penggunaan, dan konversi agar bisnis Anda terlihat kredibel dan siap bersaing secara digital.
-                  </p>
-                  <ul id="servicePoints">
-                    <li>Website UMKM dengan fitur WhatsApp</li>
-                    <li>Website company profile</li>
-                    <li>Website katalog produk</li>
-                    <li>Website event atau seminar</li>
-                    <li>Website personal branding</li>
-                  </ul>
-                </div>
-              </article>
+              <div class="service-tabs" role="tablist" aria-label="Layanan utama">
+                <button class="service-item active" type="button" data-service="clarity" aria-selected="true">Website</button>
+                <button class="service-item" type="button" data-service="structure" aria-selected="false">Optimasi</button>
+                <button class="service-item" type="button" data-service="conversion" aria-selected="false">Desain Visual</button>
+                <button class="service-item" type="button" data-service="performance" aria-selected="false">Marketing</button>
+                <button class="service-item" type="button" data-service="analytics" aria-selected="false">Konsultansi</button>
+              </div>
 
-              <article class="service-cta-card">
-                <img
-                  id="serviceImage"
-                  src="/assets/images/layanan/layanan-pembuatan-website.webp"
-                  alt="Strategic service visual"
-                />
-                <div>
-                  <p class="mono" id="serviceCtaLabel">Cakupan Hasil Layanan</p>
-                  <h3 id="serviceCtaText">Website siap online dengan desain profesional dan mudah digunakan.</h3>
+              <article class="service-detail">
+                <div class="service-copy-header">
+                  <p class="mono detail-kicker" id="serviceTag">Website</p>
+                </div>
+                <div class="service-detail-content">
+                  <h2 id="serviceTitle">Pembuatan Website Baru</h2>
+
+                  <div class="service-cta-copy-inline">
+                    <h3 id="serviceCtaText">Website siap online dengan desain profesional dan mudah digunakan.</h3>
+                  </div>
+
+                  <div class="service-points-box">
+                    <ul id="servicePoints">
+                      <li>Website UMKM dengan fitur WhatsApp</li>
+                      <li>Website company profile</li>
+                      <li>Website katalog produk</li>
+                      <li>Website event atau seminar</li>
+                      <li>Website personal branding</li>
+                      <li>Website toko online</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="service-footer-row">
                   <a class="btn btn-light" id="serviceCtaButton" href="/contact/">Mulai Proyek Anda</a>
                 </div>
               </article>
@@ -106,7 +104,7 @@ layout: null
                 <p class="micro-label mono">Katalog Preview</p>
                 <h2>Contoh Website untuk Bisnis Anda</h2>
               </div>
-              <a class="btn btn-dark" href="/katalog/">Buka Katalog</a>
+              <a class="btn btn-light" href="/katalog/">Buka Katalog</a>
             </div>
             <div class="thumb-grid">
               <a class="thumb-card" href="/katalog/barber-shop/" target="_blank" rel="noopener noreferrer">

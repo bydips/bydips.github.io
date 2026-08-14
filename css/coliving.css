@@ -681,10 +681,20 @@ main {
   text-align: center;
   border-radius: 8px;
   transition: all var(--cl-transition);
+  border: none;
+  cursor: pointer;
+  box-shadow: none;
 }
 
-.cl-price-btn:hover {
+.cl-price-btn:hover:not(:disabled) {
   background: var(--cl-primary-dark);
+}
+
+.cl-price-btn:disabled {
+  background: #d0d0d0;
+  color: #808080;
+  cursor: not-allowed;
+  box-shadow: none;
 }
 
 /* ==========================================================================
