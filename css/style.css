@@ -7,7 +7,7 @@
   --dark: #0f0f0f;
   --dark-soft: #1a1a1a;
   --accent: #D3FE50;
-  --mono: "IBM Plex Mono", monospace;
+  --mono: "IBM Plex Mono", "Montserrat", monospace;
   --sans: "Manrope", "Segoe UI", sans-serif;
   --radius-xl: 30px;
   --radius-lg: 18px;
@@ -252,6 +252,11 @@ li + li {
   z-index: 2;
   max-width: min(850px, 65%);
   padding: clamp(0.8rem, 2vw, 1.5rem);
+}
+
+body[data-page="home"] .hero-copy h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
 }
 
 .hero-copy .micro-label,
